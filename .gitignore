@@ -1,0 +1,9 @@
+# Claude Design handoff bundle (source of truth lives in this folder, not the tarball)
+.design-fetch/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

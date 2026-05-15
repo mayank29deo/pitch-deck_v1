@@ -1,0 +1,1290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kisan Saathi · Pitch Deck</title>
+<link rel="stylesheet" href="styles.css" />
+<script type="application/json" id="speaker-notes">[]</script>
+</head>
+<body>
+
+<deck-stage width="1920" height="1080">
+
+<!-- ═══════════════════ 01 · COVER ═══════════════════ -->
+<section data-label="01 Cover" class="slide-dark">
+  <div class="slide-frame">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+      <div class="logo-lockup">
+        <div class="logo-mark">क</div>
+        <span>Kisan Saathi</span>
+      </div>
+      <div style="text-align:right;font-family:var(--f-mono);font-size:22px;letter-spacing:0.1em;text-transform:uppercase;color:oklch(0.78 0.04 90);">
+        BIT Mesra · TBI Incubation Pitch<br/>
+        <span style="opacity:0.6">Funding Round · 2026</span>
+      </div>
+    </div>
+
+    <div style="flex:1;display:flex;flex-direction:column;justify-content:center;max-width:1500px;">
+      <div style="font-family:var(--f-mono);font-size:22px;letter-spacing:0.18em;text-transform:uppercase;color:oklch(0.78 0.04 90);margin-bottom:36px;">
+        <span style="color:var(--gold)">●</span>&nbsp;&nbsp;A Farmer's Digital Saathi
+      </div>
+      <h1 style="font-family:var(--f-display);font-weight:400;font-size:200px;line-height:0.92;letter-spacing:-0.04em;margin:0;color:var(--bg);">
+        From soil<br/>
+        to <em style="font-style:italic;color:var(--gold);font-weight:400">market</em>,<br/>
+        in one app.
+      </h1>
+      <div style="margin-top:48px;font-size:34px;font-family:var(--f-display);font-style:italic;color:oklch(0.85 0.04 90);max-width:1100px;line-height:1.4;">
+        Live mandi prices, instant farm-finance, AI crop diagnosis and a soil sensor — built for the 146 million Indian farm households who still walk into the bank and walk out empty-handed.
+      </div>
+    </div>
+
+    <div class="slide-footer" style="left:120px;right:120px;color:oklch(0.7 0.04 90);">
+      <span>Mayank · Founder</span>
+      <span>kisansaathi.net</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 02 · PROBLEM ═══════════════════ -->
+<section data-label="02 Problem">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">01</span> The Problem<span class="bar"></span></div>
+    <h2 class="title">A small farmer's day starts with three problems<br/>nobody has fixed.</h2>
+
+    <div style="margin-top:80px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;flex:1;">
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="idx">PROBLEM 01</div>
+          <div class="card-title" style="margin-top:14px;">No fair price.</div>
+        </div>
+        <div class="card-body">
+          He sells at the gate to the first trader who shows up — because the nearest mandi rate is 40 km away on a board he cannot read.
+        </div>
+        <div style="margin-top:24px;font-family:var(--f-display);font-style:italic;font-size:32px;color:var(--accent);">
+          Loses 12–18% on every harvest.
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;background:var(--ink);color:var(--bg);border-color:var(--ink);">
+        <div>
+          <div class="idx" style="color:var(--gold)">PROBLEM 02</div>
+          <div class="card-title" style="margin-top:14px;color:var(--bg);">No fast credit.</div>
+        </div>
+        <div class="card-body" style="color:oklch(0.85 0.02 90);">
+          Two days of paperwork, three trips to the bank, then a polite refusal. So he borrows from the moneylender at 36% — or skips seeds.
+        </div>
+        <div style="margin-top:24px;font-family:var(--f-display);font-style:italic;font-size:32px;color:var(--gold);">
+          40% of small farmers borrow informally.
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="idx">PROBLEM 03</div>
+          <div class="card-title" style="margin-top:14px;">No right crop.</div>
+        </div>
+        <div class="card-body">
+          Sows what his neighbour sowed. Soil is depleted, climate has shifted, and there's no test he can afford. Yields drop year after year.
+        </div>
+        <div style="margin-top:24px;font-family:var(--f-display);font-style:italic;font-size:32px;color:var(--accent);">
+          ₹90,000 Cr in lost yield, every year.
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>02 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 03 · CREDIT GAP ═══════════════════ -->
+<section data-label="03 Credit Gap" class="slide-tint">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">02</span> The Credit Gap<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1fr 1.2fr;gap:100px;flex:1;align-items:center;">
+      <div>
+        <h2 class="title smaller"><em>₹6 lakh crore</em><br/>in agri-credit demand a year.</h2>
+        <p class="body-text" style="margin-top:36px;">
+          And formal lenders meet less than half of it for small &amp; marginal farmers. The rest fills with moneylenders, traders and missed sowing windows.
+        </p>
+        <div style="margin-top:40px;font-family:var(--f-mono);font-size:20px;color:var(--ink-mute);letter-spacing:0.1em;">
+          SOURCE · NABARD All-India Rural Financial Inclusion Survey
+        </div>
+      </div>
+      <div>
+        <div id="creditbars">
+          <div data-stat data-bars='[
+            {"label":"Total demand for agri-credit","sub":"NABARD est.","value":600,"max":600,"color":"primary","fmt":"₹{v}k Cr"},
+            {"label":"Met by formal channels","sub":"Banks, RRBs, co-ops","value":380,"max":600,"color":"primary","fmt":"₹{v}k Cr"},
+            {"label":"Met by informal lenders","sub":"Moneylenders, traders","value":150,"max":600,"color":"accent","fmt":"₹{v}k Cr"},
+            {"label":"Unmet demand","sub":"Translates to skipped seeds &amp; idle land","value":70,"max":600,"color":"gold","fmt":"₹{v}k Cr"}
+          ]'></div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>03 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 04 · ADVISORY GAP ═══════════════════ -->
+<section data-label="04 Advisory Gap">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">03</span> The Advisory Gap<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1.4fr 1fr;gap:80px;flex:1;align-items:center;">
+      <div>
+        <div class="stat" style="font-size:240px;">₹90k<span class="unit"> Cr</span></div>
+        <div style="font-size:38px;color:var(--ink-soft);margin-top:24px;font-family:var(--f-display);font-style:italic;max-width:900px;line-height:1.3;">
+          Lost every year because farmers sow the wrong crop on tired soil.
+        </div>
+        <div style="margin-top:48px;font-family:var(--f-mono);font-size:20px;color:var(--ink-mute);letter-spacing:0.1em;">
+          ICAR · Soil Health Card data, NSO crop yield surveys
+        </div>
+      </div>
+      <div class="col" style="gap:28px;">
+        <div class="card outline">
+          <div class="card-title" style="font-size:32px;">Only 1 in 4 farmers<br/>has ever used a soil test card.</div>
+          <div class="card-body" style="font-size:22px;">Most cards expire unused — the language, units, and recommendations don't reach the field.</div>
+        </div>
+        <div class="card" style="background:var(--ink);color:var(--bg);border-color:var(--ink);">
+          <div class="card-title" style="color:var(--bg);font-size:32px;">India runs ~700<br/>Krishi Vigyan Kendras.</div>
+          <div class="card-body" style="color:oklch(0.85 0.02 90);font-size:22px;">For 146 million farm households. That's 1 advisor per 200,000 farmers.</div>
+        </div>
+        <div class="card outline">
+          <div class="card-title" style="font-size:32px;">A diagnosed disease<br/>caught 5 days late costs the entire crop.</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>04 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 05 · INFO GAP ═══════════════════ -->
+<section data-label="05 Information Gap" class="slide-accent">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">04</span> The Information Gap<span class="bar"></span></div>
+    <h2 class="title smaller">Mandi prices are public.<br/><em>Most farmers never see them in time.</em></h2>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:80px;">
+      <div>
+        <div class="stat smaller">86%</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">of Indian farmers are <b>small or marginal</b> — under 2 hectares.</div>
+      </div>
+      <div>
+        <div class="stat smaller">62%</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">sell at the <b>farm gate</b>, not at the mandi where price discovery happens.</div>
+      </div>
+      <div>
+        <div class="stat smaller">12<span class="unit">–18%</span></div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">price discount they swallow vs. the published modal rate.</div>
+      </div>
+      <div>
+        <div class="stat smaller">22</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;"><b>major Indian languages</b> spoken in farming households — most apps support 1 or 2.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:80px;font-family:var(--f-display);font-size:38px;font-style:italic;color:var(--ink);max-width:1500px;line-height:1.3;">
+      Every gap above is a missed transaction. Stack them, and you have a market<br/>nobody is serving end-to-end.
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>05 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 06 · SOLUTION INTRO ═══════════════════ -->
+<section data-label="06 Solution" class="slide-dark">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">05</span> The Solution<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:100px;flex:1;align-items:center;">
+      <div>
+        <h2 class="title" style="font-size:96px;">Meet <em style="color:var(--gold);font-style:italic;">Kisan Saathi</em>.<br/>One app. The entire farm stack.</h2>
+        <div style="margin-top:48px;font-size:34px;color:oklch(0.88 0.03 90);font-family:var(--f-display);font-style:italic;line-height:1.4;max-width:900px;">
+          Mandi prices, NBFC-backed credit, ML crop recommendation, disease diagnosis, nearby CHCs and a price-logging earnings layer — all in 3 languages, soon 8.
+        </div>
+
+        <div style="margin-top:60px;display:flex;gap:14px;flex-wrap:wrap;">
+          <span class="tag" style="background:transparent;border:1px solid oklch(0.5 0.06 145);color:oklch(0.88 0.03 90);">English</span>
+          <span class="tag" style="background:transparent;border:1px solid oklch(0.5 0.06 145);color:oklch(0.88 0.03 90);">हिन्दी</span>
+          <span class="tag" style="background:transparent;border:1px solid oklch(0.5 0.06 145);color:oklch(0.88 0.03 90);">বাংলা</span>
+          <span class="tag" style="background:transparent;border:1px dashed oklch(0.5 0.06 145);color:oklch(0.7 0.04 90);">+ 5 more in roadmap</span>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:center;">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-notch"></div>
+            <div style="padding:48px 0 0 0;height:100%;display:flex;flex-direction:column;background:#fff;color:#1f2937;">
+
+              <!-- app header -->
+              <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 14px 10px 14px;border-bottom:1px solid #e5e7eb;">
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span style="font-size:14px;">🌾</span>
+                  <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:14px;font-weight:700;color:oklch(0.45 0.13 152);">किसान साथी</span>
+                </div>
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <div style="border:1px solid #d1d5db;border-radius:6px;padding:2px 6px;font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:10px;color:#374151;display:flex;align-items:center;gap:3px;">हि <span style="font-size:7px;">▾</span></div>
+                  <div style="width:22px;height:22px;border-radius:50%;background:oklch(0.5 0.13 152);color:#fff;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;">MN</div>
+                </div>
+              </div>
+
+              <div style="padding:10px 14px;display:flex;flex-direction:column;gap:10px;flex:1;overflow:hidden;">
+
+                <!-- greeting -->
+                <div>
+                  <div style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:10px;color:oklch(0.45 0.13 152);font-weight:600;">वापस स्वागत है, 👋</div>
+                  <div style="font-family:var(--f-display);font-size:22px;font-weight:700;color:#111827;line-height:1.1;margin-top:1px;">Mayank</div>
+                  <div style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:10px;color:#6b7280;margin-top:2px;">आज का मौसम</div>
+                </div>
+
+                <!-- weather card -->
+                <div style="background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:10px 12px;border-radius:12px;">
+                  <div style="display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,0.18);padding:3px 8px;border-radius:10px;">
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:9px;font-weight:600;">आज का मौसम</span>
+                    <span style="width:5px;height:5px;border-radius:50%;background:#bbf7d0;"></span>
+                  </div>
+                  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+                    <div style="text-align:center;">
+                      <div style="font-size:26px;line-height:1;">☀️</div>
+                      <div style="font-size:8px;opacity:0.95;margin-top:4px;">Code: 1</div>
+                    </div>
+                    <div style="text-align:right;">
+                      <div style="font-family:var(--f-display);font-size:30px;font-weight:700;line-height:1;">31°</div>
+                      <div style="font-size:9px;opacity:0.95;margin-top:2px;">Wind 1.3 km/h</div>
+                    </div>
+                  </div>
+                  <div style="height:2px;background:rgba(255,255,255,0.3);border-radius:1px;margin-top:8px;"></div>
+                </div>
+
+                <!-- AI ask card -->
+                <div style="background:#f5f3ff;border-radius:12px;padding:10px 12px;">
+                  <div style="display:flex;align-items:center;gap:6px;">
+                    <span style="font-size:11px;">🎙️</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:11px;font-weight:700;color:#111827;">किसान साथी से पूछें</span>
+                    <span style="background:#a78bfa;color:#fff;font-family:var(--f-mono);font-size:7px;font-weight:700;padding:1px 5px;border-radius:4px;letter-spacing:0.05em;">AI</span>
+                  </div>
+                  <div style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:8.5px;color:#4b5563;margin-top:5px;line-height:1.4;">माइक दबाएँ, हिंदी या अंग्रेज़ी में पूछें — तुरंत जवाब पाएँ।</div>
+                  <div style="display:flex;justify-content:center;margin-top:8px;">
+                    <div style="width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid #e5e7eb;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(0,0,0,0.08);">
+                      <span style="font-size:11px;color:#7c3aed;">🎤</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="flex:1;"></div>
+
+                <!-- bottom nav -->
+                <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:2px;border-top:1px solid #e5e7eb;padding-top:6px;margin:0 -14px -2px -14px;padding-left:6px;padding-right:6px;">
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:1px;">
+                    <span style="font-size:11px;">🏠</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:6.5px;font-weight:700;color:oklch(0.5 0.13 152);">मुख्य पृष्ठ</span>
+                  </div>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:1px;">
+                    <span style="font-size:11px;">🧾</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:6.5px;color:#6b7280;">मंडी</span>
+                  </div>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:1px;">
+                    <span style="font-size:11px;">🏦</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:6.5px;color:#6b7280;text-align:center;line-height:1.1;">वित्तीय<br/>सहायता</span>
+                  </div>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:1px;">
+                    <span style="font-size:11px;">🧑‍🌾</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:6.5px;color:#6b7280;">सलाह</span>
+                  </div>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:1px;">
+                    <span style="font-size:11px;">📷</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:6.5px;color:#6b7280;text-align:center;line-height:1.1;">फसल<br/>पहचान</span>
+                  </div>
+                  <div style="display:flex;flex-direction:column;align-items:center;gap:1px;">
+                    <span style="font-size:11px;">🏥</span>
+                    <span style="font-family:'Noto Sans Devanagari','Noto Sans',sans-serif;font-size:6.5px;color:#6b7280;text-align:center;line-height:1.1;">स्वास्थ्य<br/>केंद्र</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot" style="background:var(--gold)"></span>Kisan Saathi</span>
+      <span>06 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 07 · MANDI (interactive) ═══════════════════ -->
+<section data-label="07 Mandi Prices">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">06</span> Feature 01 · Real Mandi Prices<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:80px;flex:1;align-items:center;">
+      <div>
+        <h2 class="title smaller">Live mandi rates,<br/>in <em>multiple languages</em>.</h2>
+        <p class="body-text" style="margin-top:36px;">
+          Daily prices from 24 commodities across 16 states. The same screen, in English, हिन्दी and বাংলা — with five more regional languages in roadmap.
+        </p>
+        <div style="margin-top:36px;display:flex;gap:14px;flex-wrap:wrap;">
+          <span class="chip"><span class="dot"></span>Agmarknet-aligned</span>
+          <span class="chip"><span class="dot" style="background:var(--primary)"></span>Daily refresh</span>
+          <span class="chip"><span class="dot" style="background:var(--gold)"></span>Offline cache</span>
+        </div>
+      </div>
+      <div id="mandiTicker"></div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>07 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 08 · FINANCE / NBFC ═══════════════════ -->
+<section data-label="08 Instant Finance">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">07</span> Feature 02 · Instant Farm Finance<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;flex:1;align-items:center;">
+      <div>
+        <h2 class="title smaller">A farm loan in <em>4 taps</em>,<br/>not 4 visits.</h2>
+        <p class="body-text" style="margin-top:36px;">
+          We're building NBFC partnerships to underwrite seed-and-input loans inside the app — at low interest, against the farmer's own price-log history and crop recommendation profile.
+        </p>
+
+        <div style="margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:24px;">
+          <div>
+            <div class="label">Why farmers love it</div>
+            <ul style="font-size:24px;color:var(--ink-soft);line-height:1.5;padding-left:24px;margin-top:12px;">
+              <li>No paperwork run</li>
+              <li>Approval in minutes</li>
+              <li>Transparent rate card</li>
+              <li>Repay against next harvest</li>
+            </ul>
+          </div>
+          <div>
+            <div class="label">Why NBFCs love it</div>
+            <ul style="font-size:24px;color:var(--ink-soft);line-height:1.5;padding-left:24px;margin-top:12px;">
+              <li>Pre-vetted KYC pool</li>
+              <li>Behavioural credit signal</li>
+              <li>Distribution at zero CAC</li>
+              <li>Crop-cycle repayment fit</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:20px;">
+        <div style="display:grid;grid-template-columns:60px 1fr;gap:24px;align-items:start;padding:28px;background:var(--bg-deep);border-radius:6px;">
+          <div class="glyph">01</div>
+          <div>
+            <div style="font-family:var(--f-display);font-size:32px;font-weight:500;">Apply in app</div>
+            <div style="font-size:22px;color:var(--ink-soft);margin-top:6px;">Aadhaar, land record &amp; in-app price log auto-fill the form.</div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:60px 1fr;gap:24px;align-items:start;padding:28px;background:var(--bg-deep);border-radius:6px;">
+          <div class="glyph">02</div>
+          <div>
+            <div style="font-family:var(--f-display);font-size:32px;font-weight:500;">NBFC underwrites</div>
+            <div style="font-size:22px;color:var(--ink-soft);margin-top:6px;">Behavioural data + bureau check. Decision &lt; 5 min.</div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:60px 1fr;gap:24px;align-items:start;padding:28px;background:var(--primary);color:var(--bg);border-radius:6px;">
+          <div class="glyph" style="border-color:var(--bg);color:var(--bg);">03</div>
+          <div>
+            <div style="font-family:var(--f-display);font-size:32px;font-weight:500;">Disbursed to bank</div>
+            <div style="font-size:22px;color:oklch(0.88 0.03 90);margin-top:6px;">Direct credit. We earn a 2–3% commission per disbursal.</div>
+          </div>
+        </div>
+
+        <div style="margin-top:8px;padding:20px 28px;border:1px dashed var(--line);border-radius:6px;font-family:var(--f-mono);font-size:20px;color:var(--ink-mute);text-align:center;">
+          PARTNERSHIP TARGETS · 2 NBFCs Q3 ·  PSL banks Q4
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>08 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 09 · EARN FLYWHEEL ═══════════════════ -->
+<section data-label="09 Earn Flywheel" class="slide-gold">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">08</span> Feature 03 · The Earn Flywheel<span class="bar"></span></div>
+
+    <h2 class="title smaller">Farmers <em>earn ₹10</em> for every 10 prices they log.<br/>We build the country's first <span class="green">district-grade</span> price dataset.</h2>
+
+    <div style="margin-top:80px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;">
+
+      <div style="padding:36px;background:var(--bg);border-radius:6px 0 0 6px;border:1px solid var(--line);">
+        <div class="label">FARMER SIDE</div>
+        <div style="font-family:var(--f-display);font-size:48px;font-weight:500;margin-top:16px;line-height:1.05;">Logs a price.<br/>Gets ₹1.</div>
+        <div style="margin-top:24px;font-size:24px;color:var(--ink-soft);line-height:1.4;">Direct to bank. ₹100 minimum payout. A side income while she's already at the mandi.</div>
+        <div style="margin-top:32px;padding:16px;background:var(--gold-tint);border-radius:4px;font-family:var(--f-mono);font-size:20px;color:var(--ink-soft);">
+          AVG ENGAGED USER&nbsp;&nbsp;<b style="color:var(--accent)">₹240/mo</b>
+        </div>
+      </div>
+
+      <div style="padding:36px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;">
+        <div style="font-family:var(--f-display);font-size:120px;color:var(--gold);font-weight:400;line-height:1;">⇄</div>
+        <div style="margin-top:24px;font-family:var(--f-display);font-size:36px;font-weight:500;line-height:1.2;">Win–win<br/>data exchange.</div>
+      </div>
+
+      <div style="padding:36px;background:var(--bg);border-radius:0 6px 6px 0;border:1px solid var(--line);">
+        <div class="label">OUR SIDE</div>
+        <div style="font-family:var(--f-display);font-size:48px;font-weight:500;margin-top:16px;line-height:1.05;">100k entries<br/>= a moat.</div>
+        <div style="margin-top:24px;font-size:24px;color:var(--ink-soft);line-height:1.4;">Real-time, district-wise commodity prices. We license the API to agritechs, traders &amp; analysts.</div>
+        <div style="margin-top:32px;padding:16px;background:var(--accent-tint);border-radius:4px;font-family:var(--f-mono);font-size:20px;color:var(--ink-soft);">
+          API LICENSE FLOOR&nbsp;&nbsp;<b style="color:var(--accent)">₹15L–₹40L/yr</b>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:60px;text-align:center;font-family:var(--f-display);font-style:italic;font-size:30px;color:var(--ink-soft);max-width:1400px;margin-left:auto;margin-right:auto;">
+      No agritech in India has solved data this way — they pay surveyors, we pay the source.
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>09 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 10 · SOIL DEVICE (interactive) ═══════════════════ -->
+<section data-label="10 Soil Saathi Device">
+  <div class="slide-frame" style="padding:80px 100px 80px 100px;">
+    <div class="eyebrow"><span class="num">09</span> Feature 04 · The Soil Saathi Device<span class="bar"></span></div>
+    <h2 class="title smaller" style="margin-bottom:36px;font-size:54px;">The <em>hero product</em>: ₹6,000 of hardware,<br/>the right crop every season.</h2>
+    <div id="soilDemo" style="flex:1;display:flex;align-items:flex-start;"></div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>10 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 11 · DISEASE DETECT ═══════════════════ -->
+<section data-label="11 Disease Detect" class="slide-tint">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">10</span> Feature 05 · Disease, Diagnosed<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:100px;flex:1;align-items:center;">
+      <div>
+        <h2 class="title smaller">Snap the leaf.<br/><em>Get a 6-line answer.</em></h2>
+        <p class="body-text" style="margin-top:36px;">
+          On-device + cloud vision model identifies the most likely disease, severity, and a step-by-step organic + chemical remedy — in the user's language.
+        </p>
+        <div style="margin-top:48px;display:flex;gap:24px;">
+          <div>
+            <div style="font-family:var(--f-display);font-size:88px;font-weight:500;color:var(--primary);line-height:1;">38</div>
+            <div style="font-size:22px;color:var(--ink-mute);font-family:var(--f-mono);letter-spacing:0.05em;margin-top:8px;">CROP DISEASES<br/>SUPPORTED AT LAUNCH</div>
+          </div>
+          <div style="width:1px;background:var(--line);"></div>
+          <div>
+            <div style="font-family:var(--f-display);font-size:88px;font-weight:500;color:var(--primary);line-height:1;">&lt;3s</div>
+            <div style="font-size:22px;color:var(--ink-mute);font-family:var(--f-mono);letter-spacing:0.05em;margin-top:8px;">FROM PHOTO TO<br/>DIAGNOSIS</div>
+          </div>
+          <div style="width:1px;background:var(--line);"></div>
+          <div>
+            <div style="font-family:var(--f-display);font-size:88px;font-weight:500;color:var(--primary);line-height:1;">93%</div>
+            <div style="font-size:22px;color:var(--ink-mute);font-family:var(--f-mono);letter-spacing:0.05em;margin-top:8px;">TOP-1 ACCURACY<br/>ON OUR TEST SET</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="padding:0;overflow:hidden;">
+        <div style="aspect-ratio:1.4;background:linear-gradient(135deg, oklch(0.55 0.1 145) 0%, oklch(0.32 0.06 145) 100%);position:relative;">
+          <div style="position:absolute;inset:24px;border:1.5px dashed oklch(0.85 0.03 90);border-radius:6px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:32px;font-family:var(--f-mono);color:oklch(0.85 0.03 90);font-size:22px;">
+            [ leaf photograph · upload from camera ]
+          </div>
+          <div style="position:absolute;top:36px;right:36px;background:var(--bg);padding:8px 16px;border-radius:4px;font-family:var(--f-mono);font-size:18px;letter-spacing:0.1em;">SCANNING…</div>
+        </div>
+        <div style="padding:32px;">
+          <div class="label">DIAGNOSIS · 96.4% confidence</div>
+          <div style="font-family:var(--f-display);font-size:42px;font-weight:500;margin-top:14px;">Tomato Late Blight</div>
+          <div style="margin-top:8px;font-family:var(--f-display);font-style:italic;font-size:24px;color:var(--ink-soft);">टमाटर का पछेती झुलसा</div>
+          <div style="margin-top:24px;display:flex;gap:14px;">
+            <span class="tag" style="background:var(--accent);color:var(--bg);">SEVERITY: HIGH</span>
+            <span class="tag">STAGE: 3 of 4</span>
+            <span class="tag">SPREAD: ACTIVE</span>
+          </div>
+          <div style="margin-top:20px;font-size:20px;color:var(--ink-soft);line-height:1.4;">
+            Recommended: 0.2% Mancozeb spray + remove infected leaves within 24h.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>11 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 12 · NEARBY MAP ═══════════════════ -->
+<section data-label="12 Nearby Services">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">11</span> Feature 06 · Everything Around You<span class="bar"></span></div>
+    <div style="display:grid;grid-template-columns:1fr 1.3fr;gap:80px;flex:1;align-items:center;">
+      <div>
+        <h2 class="title smaller">CHC, hospitals, banks,<br/>schemes — <em>mapped</em>.</h2>
+        <p class="body-text" style="margin-top:36px;">
+          Custom Hiring Centres for tractors. Govt. &amp; private hospitals. Banks &amp; co-op societies. Pradhan Mantri Fasal Bima offices. All filtered, all routed.
+        </p>
+        <div style="margin-top:36px;font-family:var(--f-mono);font-size:20px;color:var(--ink-mute);letter-spacing:0.08em;">
+          GOOGLE PLACES API · OPENSTREETMAP CONTRIBUTOR FALLBACK
+        </div>
+
+        <div style="margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <span class="tag">CHC Centres</span>
+          <span class="tag">Govt. Hospitals</span>
+          <span class="tag">Pvt. Hospitals</span>
+          <span class="tag">Pharmacies</span>
+          <span class="tag">Banks · NBFCs</span>
+          <span class="tag">Co-op Societies</span>
+          <span class="tag">KVKs</span>
+          <span class="tag">Mandis</span>
+        </div>
+      </div>
+
+      <!-- abstracted map -->
+      <div style="position:relative;aspect-ratio:1.3;background:var(--bg-deep);border:1px solid var(--line);border-radius:8px;overflow:hidden;">
+        <!-- grid -->
+        <div style="position:absolute;inset:0;background-image:
+          linear-gradient(var(--line-soft) 1px, transparent 1px),
+          linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
+          background-size: 60px 60px;opacity:0.6;"></div>
+        <!-- 'roads' -->
+        <svg viewBox="0 0 600 460" style="position:absolute;inset:0;width:100%;height:100%;">
+          <path d="M 40 230 C 200 100, 400 380, 580 200" stroke="var(--accent-soft)" stroke-width="3" fill="none" opacity="0.5"/>
+          <path d="M 300 30 L 300 440" stroke="var(--primary-soft)" stroke-width="2" fill="none" opacity="0.4"/>
+          <path d="M 80 80 L 540 400" stroke="var(--ink-mute)" stroke-width="1.5" fill="none" opacity="0.3" stroke-dasharray="6 6"/>
+        </svg>
+        <!-- markers -->
+        <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 12px oklch(0.62 0.13 50 / 0.2),0 0 0 28px oklch(0.62 0.13 50 / 0.08);"></div>
+        <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--f-mono);font-size:14px;color:var(--bg);font-weight:600;">YOU</div>
+
+        <div style="position:absolute;left:22%;top:30%;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--bg);border:2px solid var(--primary);"></div>
+          <div style="margin-top:4px;font-size:14px;font-family:var(--f-mono);background:var(--bg);padding:2px 8px;border-radius:3px;">CHC · 2.1 km</div>
+        </div>
+        <div style="position:absolute;left:75%;top:25%;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);"></div>
+          <div style="margin-top:4px;font-size:14px;font-family:var(--f-mono);background:var(--bg);padding:2px 8px;border-radius:3px;">Hospital · 4.8 km</div>
+        </div>
+        <div style="position:absolute;left:30%;top:75%;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);"></div>
+          <div style="margin-top:4px;font-size:14px;font-family:var(--f-mono);background:var(--bg);padding:2px 8px;border-radius:3px;">SBI Branch · 3.4 km</div>
+        </div>
+        <div style="position:absolute;left:78%;top:70%;display:flex;flex-direction:column;align-items:center;">
+          <div style="width:36px;height:36px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);"></div>
+          <div style="margin-top:4px;font-size:14px;font-family:var(--f-mono);background:var(--bg);padding:2px 8px;border-radius:3px;">KVK · 6.2 km</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>12 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 13 · DATA FLYWHEEL / MOAT ═══════════════════ -->
+<section data-label="13 Data Flywheel" class="slide-dark">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">12</span> The Moat<span class="bar"></span></div>
+    <h2 class="title">Every user makes <em>the next recommendation smarter</em>.</h2>
+
+    <div style="margin-top:80px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
+      <div style="flex:1;text-align:center;padding:36px 18px;background:oklch(0.4 0.05 145);border-radius:8px;">
+        <div style="font-family:var(--f-mono);font-size:18px;color:var(--gold);letter-spacing:0.12em;margin-bottom:14px;">01</div>
+        <div style="font-family:var(--f-display);font-size:32px;font-weight:500;line-height:1.1;color:var(--bg);">Soil probe<br/>readings</div>
+        <div style="font-size:20px;opacity:0.7;margin-top:14px;line-height:1.4;color:oklch(0.85 0.03 90);">Real NPK + pH from real fields.</div>
+      </div>
+      <div style="font-size:48px;color:var(--gold);font-family:var(--f-display);">→</div>
+      <div style="flex:1;text-align:center;padding:36px 18px;background:oklch(0.4 0.05 145);border-radius:8px;">
+        <div style="font-family:var(--f-mono);font-size:18px;color:var(--gold);letter-spacing:0.12em;margin-bottom:14px;">02</div>
+        <div style="font-family:var(--f-display);font-size:32px;font-weight:500;line-height:1.1;color:var(--bg);">Mandi prices<br/>logged by farmers</div>
+        <div style="font-size:20px;opacity:0.7;margin-top:14px;line-height:1.4;color:oklch(0.85 0.03 90);">District-wise, daily, ground truth.</div>
+      </div>
+      <div style="font-size:48px;color:var(--gold);font-family:var(--f-display);">→</div>
+      <div style="flex:1;text-align:center;padding:36px 18px;background:oklch(0.4 0.05 145);border-radius:8px;">
+        <div style="font-family:var(--f-mono);font-size:18px;color:var(--gold);letter-spacing:0.12em;margin-bottom:14px;">03</div>
+        <div style="font-family:var(--f-display);font-size:32px;font-weight:500;line-height:1.1;color:var(--bg);">Disease scans<br/>+ outcomes</div>
+        <div style="font-size:20px;opacity:0.7;margin-top:14px;line-height:1.4;color:oklch(0.85 0.03 90);">Labelled vision dataset.</div>
+      </div>
+      <div style="font-size:48px;color:var(--gold);font-family:var(--f-display);">→</div>
+      <div style="flex:1;text-align:center;padding:36px 18px;background:var(--gold);color:var(--ink);border-radius:8px;">
+        <div style="font-family:var(--f-mono);font-size:18px;color:var(--ink);letter-spacing:0.12em;margin-bottom:14px;opacity:0.8;">04</div>
+        <div style="font-family:var(--f-display);font-size:32px;font-weight:500;line-height:1.1;color:var(--ink);">Better<br/>recommendations</div>
+        <div style="font-size:20px;margin-top:14px;line-height:1.4;color:var(--ink);opacity:0.8;">Defensible IP. API to agritechs.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:80px;display:flex;gap:48px;justify-content:center;">
+      <div style="text-align:center;">
+        <div style="font-family:var(--f-display);font-size:88px;font-weight:500;color:var(--gold);line-height:1;">3</div>
+        <div style="font-size:22px;font-family:var(--f-mono);letter-spacing:0.1em;margin-top:8px;color:oklch(0.85 0.03 90);">PROPRIETARY DATA STREAMS</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-family:var(--f-display);font-size:88px;font-weight:500;color:var(--gold);line-height:1;">D2C → B2B</div>
+        <div style="font-size:22px;font-family:var(--f-mono);letter-spacing:0.1em;margin-top:8px;color:oklch(0.85 0.03 90);">DATA-LICENSING UPSIDE</div>
+      </div>
+      <div style="text-align:center;">
+        <div style="font-family:var(--f-display);font-size:88px;font-weight:500;color:var(--gold);line-height:1;">∞</div>
+        <div style="font-size:22px;font-family:var(--f-mono);letter-spacing:0.1em;margin-top:8px;color:oklch(0.85 0.03 90);">COMPOUNDING WITH SCALE</div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot" style="background:var(--gold)"></span>Kisan Saathi</span>
+      <span>13 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 14 · MARKET SIZE ═══════════════════ -->
+<section data-label="14 Market Size">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">13</span> Market Opportunity<span class="bar"></span></div>
+    <h2 class="title smaller" style="margin-bottom:64px;">India agritech: <em>$24B by 2025</em>,<br/>and 146M households still under-served.</h2>
+    <div id="marketWaterfall" style="flex:1;display:flex;align-items:center;"></div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>14 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 15 · POSITIONING ═══════════════════ -->
+<section data-label="15 Where We Win">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">14</span> Where We Win<span class="bar"></span></div>
+    <h2 class="title smaller">Most agritechs pick one lane.<br/><em>We sit at the intersection of three.</em></h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;flex:1;align-items:center;margin-top:48px;">
+      <!-- venn -->
+      <div style="position:relative;height:600px;">
+        <div style="position:absolute;left:50%;top:18%;transform:translate(-50%,0);width:380px;height:380px;border-radius:50%;background:oklch(0.55 0.08 145 / 0.35);mix-blend-mode:multiply;"></div>
+        <div style="position:absolute;left:18%;top:48%;width:380px;height:380px;border-radius:50%;background:oklch(0.62 0.13 50 / 0.35);mix-blend-mode:multiply;"></div>
+        <div style="position:absolute;right:18%;top:48%;width:380px;height:380px;border-radius:50%;background:oklch(0.72 0.12 85 / 0.4);mix-blend-mode:multiply;"></div>
+
+        <div style="position:absolute;left:50%;top:8%;transform:translate(-50%,0);text-align:center;">
+          <div class="label" style="color:var(--primary);">SOFTWARE</div>
+          <div style="font-family:var(--f-display);font-size:26px;font-weight:500;margin-top:4px;">App + ML</div>
+        </div>
+        <div style="position:absolute;left:8%;bottom:8%;text-align:center;">
+          <div class="label" style="color:var(--accent);">HARDWARE</div>
+          <div style="font-family:var(--f-display);font-size:26px;font-weight:500;margin-top:4px;">Soil Saathi</div>
+        </div>
+        <div style="position:absolute;right:8%;bottom:8%;text-align:center;">
+          <div class="label" style="color:oklch(0.55 0.1 85);">DATA</div>
+          <div style="font-family:var(--f-display);font-size:26px;font-weight:500;margin-top:4px;">Earn Layer</div>
+        </div>
+
+        <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;background:var(--bg);padding:20px 28px;border:2px solid var(--ink);border-radius:6px;">
+          <div style="font-family:var(--f-display);font-style:italic;font-size:36px;font-weight:500;color:var(--ink);">Kisan Saathi</div>
+        </div>
+      </div>
+
+      <div>
+        <table class="tbl">
+          <thead>
+            <tr><th>Player</th><th>App</th><th>Hardware</th><th>Data Loop</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>DeHaat</td><td>✓</td><td>—</td><td>partial</td></tr>
+            <tr><td>AgroStar</td><td>✓</td><td>—</td><td>—</td></tr>
+            <tr><td>Cropin</td><td>—</td><td>—</td><td>satellite</td></tr>
+            <tr><td>Krishify</td><td>✓</td><td>—</td><td>social</td></tr>
+            <tr><td>Fasal</td><td>✓</td><td>IoT</td><td>partial</td></tr>
+            <tr class="highlight"><td><b>Kisan Saathi</b></td><td>✓</td><td>✓</td><td>✓ owned</td></tr>
+          </tbody>
+        </table>
+        <div style="margin-top:28px;font-family:var(--f-display);font-style:italic;font-size:26px;color:var(--ink-soft);line-height:1.3;max-width:620px;">
+          The wedge: a vertically-integrated stack at feature-phone price.
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>15 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 16 · BUSINESS MODEL ═══════════════════ -->
+<section data-label="16 Business Model" class="slide-accent">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">15</span> Business Model<span class="bar"></span></div>
+    <h2 class="title smaller">Five revenue lines.<br/><em>One user base.</em></h2>
+
+    <div style="margin-top:80px;display:grid;grid-template-columns:repeat(5,1fr);gap:20px;flex:1;">
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="idx">01</div>
+          <div class="card-title" style="font-size:32px;margin-top:14px;">Premium subscription</div>
+        </div>
+        <div>
+          <div class="card-body" style="font-size:22px;">Pro mandi alerts, advanced advisory, multi-farm dashboards.</div>
+          <div style="margin-top:24px;font-family:var(--f-display);font-size:36px;color:var(--accent);font-weight:500;">₹49–199<span style="font-size:18px;color:var(--ink-mute);">/mo</span></div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;background:var(--ink);color:var(--bg);border-color:var(--ink);">
+        <div>
+          <div class="idx" style="color:var(--gold)">02</div>
+          <div class="card-title" style="font-size:32px;margin-top:14px;color:var(--bg);">NBFC commissions</div>
+        </div>
+        <div>
+          <div class="card-body" style="font-size:22px;color:oklch(0.85 0.02 90);">2–3% of every disbursal we originate.</div>
+          <div style="margin-top:24px;font-family:var(--f-display);font-size:36px;color:var(--gold);font-weight:500;">₹150–400<span style="font-size:18px;opacity:0.7;">/loan</span></div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="idx">03</div>
+          <div class="card-title" style="font-size:32px;margin-top:14px;">Soil Saathi device</div>
+        </div>
+        <div>
+          <div class="card-body" style="font-size:22px;">D2C and B2B (FPOs, dealers). ₹2k+ margin per unit at scale.</div>
+          <div style="margin-top:24px;font-family:var(--f-display);font-size:36px;color:var(--accent);font-weight:500;">₹6,000<span style="font-size:18px;color:var(--ink-mute);">/unit</span></div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;background:var(--primary);color:var(--bg);border-color:var(--primary);">
+        <div>
+          <div class="idx" style="color:var(--gold)">04</div>
+          <div class="card-title" style="font-size:32px;margin-top:14px;color:var(--bg);">Data API licensing</div>
+        </div>
+        <div>
+          <div class="card-body" style="font-size:22px;color:oklch(0.88 0.03 90);">District-wise prices, agritechs and analysts pay per seat.</div>
+          <div style="margin-top:24px;font-family:var(--f-display);font-size:36px;color:var(--gold);font-weight:500;">₹15–40 L<span style="font-size:18px;opacity:0.7;">/yr</span></div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;">
+        <div>
+          <div class="idx">05</div>
+          <div class="card-title" style="font-size:32px;margin-top:14px;">Marketplace fee</div>
+        </div>
+        <div>
+          <div class="card-body" style="font-size:22px;">Hyperpure, eNAM, Amazon — referral commissions on Sell flow.</div>
+          <div style="margin-top:24px;font-family:var(--f-display);font-size:36px;color:var(--accent);font-weight:500;">~1%<span style="font-size:18px;color:var(--ink-mute);">/GMV</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>16 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 17 · UNIT ECON (interactive) ═══════════════════ -->
+<section data-label="17 Unit Economics">
+  <div class="slide-frame" style="padding:80px 100px 80px 100px;">
+    <div class="eyebrow"><span class="num">16</span> Unit Economics · <span style="color:var(--accent)">DRAG TO MODEL</span><span class="bar"></span></div>
+    <h2 class="title smaller" style="margin-bottom:28px;font-size:48px;">Pull the sliders. <em>The model holds at every reasonable point.</em></h2>
+    <div id="unitEcon" style="flex:1;min-height:0;"></div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>17 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 18 · TRACTION ═══════════════════ -->
+<section data-label="18 Traction" class="slide-tint">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">17</span> Traction<span class="bar"></span></div>
+    <h2 class="title smaller">What is <em>live today</em>.</h2>
+
+    <div style="margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;">
+      <div>
+        <div class="stat smaller">11</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">Production screens deployed on Vercel.</div>
+      </div>
+      <div>
+        <div class="stat smaller">3</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">Languages live · English, हिन्दी, বাংলা.</div>
+      </div>
+      <div>
+        <div class="stat smaller">24</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">Commodities · 16 states in mandi engine.</div>
+      </div>
+      <div>
+        <div class="stat smaller">6</div>
+        <div style="font-size:24px;color:var(--ink-soft);margin-top:18px;line-height:1.4;">Working APIs · weather, mandi, places, voice, ML, earn.</div>
+      </div>
+    </div>
+
+    <div style="margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:48px;">
+      <div class="card outline">
+        <div class="label">SHIPPED</div>
+        <div style="margin-top:18px;display:flex;flex-direction:column;gap:14px;font-size:24px;color:var(--ink);">
+          <div>● Mandi engine · 24 commodities, season-aware</div>
+          <div>● Crop recommendation ML model · Railway-deployed</div>
+          <div>● Quick Loan flow + finance dashboard</div>
+          <div>● Disease detection v1 · 38 classes</div>
+          <div>● Earn layer · price logging + payout flow</div>
+          <div>● Voice assistant · multi-lingual</div>
+          <div>● Health/CHC mapping · Google + OSM fallback</div>
+        </div>
+      </div>
+      <div class="card" style="background:var(--ink);color:var(--bg);border-color:var(--ink);">
+        <div class="label" style="color:var(--gold)">IN BUILD</div>
+        <div style="margin-top:18px;display:flex;flex-direction:column;gap:14px;font-size:24px;color:var(--bg);">
+          <div>○ Soil Saathi probe · PCB v2, ₹9.5k BOM today</div>
+          <div>○ NBFC partnership pipeline · 2 in conversation</div>
+          <div>○ Telugu, Marathi, Tamil, Punjabi, Gujarati i18n</div>
+          <div>○ Farmer voice onboarding (no-typing flow)</div>
+          <div>○ Offline-first PWA wrapper</div>
+          <div>○ FPO-tier B2B dashboard</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi · LIVE DEMO at kisansaathi.net</span>
+      <span>18 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 19 · ROADMAP ═══════════════════ -->
+<section data-label="19 Roadmap">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">18</span> 12-Month Roadmap<span class="bar"></span></div>
+    <h2 class="title smaller">From BIT Mesra <em>to 100,000 farmers</em>.</h2>
+
+    <div style="margin-top:80px;flex:1;">
+      <div style="position:relative;height:6px;background:var(--line);border-radius:3px;margin:0 60px;">
+        <div style="position:absolute;left:0;top:0;height:100%;width:8%;background:var(--accent);border-radius:3px;"></div>
+        <!-- markers -->
+        <div style="position:absolute;left:8%;top:50%;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--accent);border:4px solid var(--bg);box-shadow:0 0 0 1px var(--accent);"></div>
+        <div style="position:absolute;left:33%;top:50%;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--bg);border:3px solid var(--primary);"></div>
+        <div style="position:absolute;left:58%;top:50%;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--bg);border:3px solid var(--primary);"></div>
+        <div style="position:absolute;left:83%;top:50%;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--bg);border:3px solid var(--primary);"></div>
+      </div>
+
+      <div style="margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding:0 24px;">
+        <div>
+          <div class="tag accent">Q1 · NOW</div>
+          <div style="font-family:var(--f-display);font-size:38px;font-weight:500;margin-top:18px;line-height:1.1;">Incubation &amp; Pilot</div>
+          <div style="margin-top:18px;font-size:22px;color:var(--ink-soft);line-height:1.5;">
+            BIT Mesra TBI onboarding · 500 farmer pilot in Jharkhand · Soil Saathi PCB v2 · NBFC LOI #1.
+          </div>
+        </div>
+        <div>
+          <div class="tag">Q2</div>
+          <div style="font-family:var(--f-display);font-size:38px;font-weight:500;margin-top:18px;line-height:1.1;">Scale &amp; Localise</div>
+          <div style="margin-top:18px;font-size:22px;color:var(--ink-soft);line-height:1.5;">
+            5 more languages · 5,000 farmers · Soil Saathi v3 down to ₹7k BOM · first ₹ from loan flow.
+          </div>
+        </div>
+        <div>
+          <div class="tag">Q3</div>
+          <div style="font-family:var(--f-display);font-size:38px;font-weight:500;margin-top:18px;line-height:1.1;">Hardware Launch</div>
+          <div style="margin-top:18px;font-size:22px;color:var(--ink-soft);line-height:1.5;">
+            Soil Saathi B2B with 3 FPOs · 25,000 farmers · API licensing v1 to 2 agritechs.
+          </div>
+        </div>
+        <div>
+          <div class="tag">Q4</div>
+          <div style="font-family:var(--f-display);font-size:38px;font-weight:500;margin-top:18px;line-height:1.1;">Series-A Ready</div>
+          <div style="margin-top:18px;font-size:22px;color:var(--ink-soft);line-height:1.5;">
+            100,000 active farmers · ₹2 Cr ARR run-rate · Series A from agri/fintech VCs.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>19 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 20 · TEAM ═══════════════════ -->
+<section data-label="20 Team">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">19</span> Team<span class="bar"></span></div>
+    <h2 class="title smaller">A founder, an operator, an academic. <em>Three keys</em> turning together.</h2>
+
+    <div style="margin-top:36px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;flex:1;min-height:0;">
+
+      <!-- ── Mayank ── -->
+      <div class="card" style="display:flex;flex-direction:column;gap:16px;padding:28px;">
+        <div style="height:170px;background:var(--primary);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-style:italic;font-size:120px;color:var(--bg);font-weight:500;line-height:1;flex-shrink:0;">M</div>
+        <div style="display:flex;flex-direction:column;gap:6px;min-height:0;">
+          <div style="font-family:var(--f-display);font-size:28px;font-weight:500;line-height:1.1;">Mayank Narayan</div>
+          <div class="label" style="color:var(--primary);font-size:13px;">FOUNDER · CEO</div>
+          <div style="font-size:15px;color:var(--ink-mute);font-style:italic;">B.Tech EEE · BIT Mesra · '26</div>
+          <div style="margin-top:8px;font-size:16px;color:var(--ink-soft);line-height:1.45;">
+            Built every screen, API and ML pipeline himself. Sensor firmware to React Native to crop-recommendation models — full stack, end-to-end.
+          </div>
+          <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--rule);font-family:var(--f-mono);font-size:11px;letter-spacing:0.08em;color:var(--ink-mute);text-transform:uppercase;">
+            Owns the product
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Pranshu ── -->
+      <div class="card" style="display:flex;flex-direction:column;gap:16px;padding:28px;">
+        <div style="height:170px;background:var(--accent);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-style:italic;font-size:120px;color:var(--bg);font-weight:500;line-height:1;flex-shrink:0;">P</div>
+        <div style="display:flex;flex-direction:column;gap:6px;min-height:0;">
+          <div style="font-family:var(--f-display);font-size:28px;font-weight:500;line-height:1.1;">Pranshu Patidar</div>
+          <div class="label" style="color:var(--accent);font-size:13px;">CO-FOUNDER · COO &amp; ANGEL</div>
+          <div style="font-size:15px;color:var(--ink-mute);font-style:italic;">B.Tech IIT Kanpur · '18</div>
+          <div style="margin-top:8px;font-size:16px;color:var(--ink-soft);line-height:1.45;">
+            2+ yrs <strong>Sr. Program Manager at AGRIM</strong> — India's largest agri-input B2B marketplace. Knows the dealer-distributor stack cold. Backing the round with capital <em>and</em> conviction.
+          </div>
+          <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--rule);font-family:var(--f-mono);font-size:11px;letter-spacing:0.08em;color:var(--ink-mute);text-transform:uppercase;">
+            Owns GTM &amp; ops
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Dr. Gupta ── -->
+      <div class="card" style="display:flex;flex-direction:column;gap:16px;padding:28px;">
+        <div style="height:170px;background:var(--gold);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-style:italic;font-size:120px;color:var(--ink);font-weight:500;line-height:1;flex-shrink:0;">G</div>
+        <div style="display:flex;flex-direction:column;gap:6px;min-height:0;">
+          <div style="font-family:var(--f-display);font-size:28px;font-weight:500;line-height:1.1;">Dr. G. S. Gupta</div>
+          <div class="label" style="color:oklch(0.55 0.12 70);font-size:13px;">BOARD ADVISOR · MENTOR</div>
+          <div style="font-size:15px;color:var(--ink-mute);font-style:italic;">Asst. Professor EEE · BIT Mesra</div>
+          <div style="margin-top:8px;font-size:16px;color:var(--ink-soft);line-height:1.45;">
+            Academic guide for the founding research. Anchors the company inside <strong>BIT Mesra's TBI</strong> — lab access, student-engineer pipeline, NABARD &amp; KVK doors.
+          </div>
+          <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--rule);font-family:var(--f-mono);font-size:11px;letter-spacing:0.08em;color:var(--ink-mute);text-transform:uppercase;">
+            Mentor equity · 10–12%
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>20 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 21 · THE ASK ═══════════════════ -->
+<section data-label="21 The Ask" class="slide-dark">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">20</span> The Ask<span class="bar"></span></div>
+
+    <div id="askSlide" style="flex:1;display:flex;align-items:center;"></div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot" style="background:var(--gold)"></span>Kisan Saathi</span>
+      <span>21 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 22 · VALUATION DEFENSE (interactive) ═══════════════════ -->
+<section data-label="22 Why 74L is Conservative">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">21</span> Why <span id="valDefEyebrow">₹74 L</span> Pre-Money is <span style="color:var(--accent)">Conservative</span><span class="bar"></span></div>
+    <h2 class="title smaller" style="margin-bottom:48px;">Five anchors. <em>The mid-band lands at <span id="valDefMid">₹74 L</span>.</em></h2>
+    <div id="valDef" style="flex:1;"></div>
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>22 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 23 · USE OF FUNDS ═══════════════════ -->
+<section data-label="23 Use of Funds" class="slide-accent">
+  <div class="slide-frame">
+    <div class="eyebrow"><span class="num">22</span> Use of Funds<span class="bar"></span></div>
+    <h2 class="title smaller">Where the <em>₹6 lakh</em> goes.</h2>
+
+    <div style="margin-top:80px;display:grid;grid-template-columns:1.2fr 1fr;gap:80px;flex:1;align-items:center;">
+      <div style="display:flex;flex-direction:column;gap:24px;">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;">
+            <span style="font-family:var(--f-display);font-size:32px;font-weight:500;">Hardware R&amp;D · Soil Saathi v3</span>
+            <span style="font-family:var(--f-mono);font-size:26px;color:var(--accent);font-weight:500;">₹2.4 L · 40%</span>
+          </div>
+          <div class="bar-track" style="height:18px;"><div class="bar-fill accent" style="--target:80%;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;">
+            <span style="font-family:var(--f-display);font-size:32px;font-weight:500;">Pilot · 500 farmers, Jharkhand</span>
+            <span style="font-family:var(--f-mono);font-size:26px;color:var(--accent);font-weight:500;">₹1.5 L · 25%</span>
+          </div>
+          <div class="bar-track" style="height:18px;"><div class="bar-fill accent" style="--target:50%;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;">
+            <span style="font-family:var(--f-display);font-size:32px;font-weight:500;">Localisation · 5 languages</span>
+            <span style="font-family:var(--f-mono);font-size:26px;color:var(--accent);font-weight:500;">₹0.9 L · 15%</span>
+          </div>
+          <div class="bar-track" style="height:18px;"><div class="bar-fill" style="--target:30%;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;">
+            <span style="font-family:var(--f-display);font-size:32px;font-weight:500;">Cloud / ML infra · 12 months</span>
+            <span style="font-family:var(--f-mono);font-size:26px;color:var(--accent);font-weight:500;">₹0.6 L · 10%</span>
+          </div>
+          <div class="bar-track" style="height:18px;"><div class="bar-fill" style="--target:20%;"></div></div>
+        </div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;">
+            <span style="font-family:var(--f-display);font-size:32px;font-weight:500;">Compliance · BIS, MSME, GST</span>
+            <span style="font-family:var(--f-mono);font-size:26px;color:var(--accent);font-weight:500;">₹0.6 L · 10%</span>
+          </div>
+          <div class="bar-track" style="height:18px;"><div class="bar-fill gold" style="--target:20%;"></div></div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:24px;">
+        <div class="card" style="background:var(--ink);color:var(--bg);border-color:var(--ink);">
+          <div class="label" style="color:var(--gold)">12-MONTH MILESTONES</div>
+          <div style="margin-top:24px;display:flex;flex-direction:column;gap:18px;font-size:24px;line-height:1.45;">
+            <div>↗  Soil Saathi BOM at <b>₹6.5k</b> with first 200 units</div>
+            <div>↗  <b>500 → 25,000</b> active farmers</div>
+            <div>↗  Live in <b>8 languages</b></div>
+            <div>↗  <b>2 NBFC partnerships</b> live</div>
+            <div>↗  ₹ <b>2 Cr ARR run-rate</b></div>
+            <div>↗  Series-A conversation by Q4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-footer">
+      <span class="brand"><span class="dot"></span>Kisan Saathi</span>
+      <span>23 / 24</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 24 · CLOSE ═══════════════════ -->
+<section data-label="24 Close" class="slide-dark">
+  <div class="slide-frame full-center" style="padding-top:0;padding-bottom:0;">
+    <div style="max-width:1500px;text-align:center;">
+      <div style="font-family:var(--f-mono);font-size:22px;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:48px;">
+        — The Ask —
+      </div>
+      <h1 style="font-family:var(--f-display);font-weight:400;font-size:160px;line-height:0.95;letter-spacing:-0.04em;margin:0;color:var(--bg);">
+        Let's build the<br/>
+        <em style="font-style:italic;color:var(--gold);font-weight:400">farmer's digital saathi</em>.
+      </h1>
+      <div style="margin-top:64px;font-family:var(--f-display);font-style:italic;font-size:38px;color:oklch(0.88 0.03 90);max-width:1200px;margin-left:auto;margin-right:auto;line-height:1.4;">
+        <span id="closingAsk">₹6 L · 7.5% · ₹74 L pre-money</span>. Open to negotiate the structure, not the conviction.
+      </div>
+
+      <div style="margin-top:96px;display:flex;justify-content:center;gap:64px;font-family:var(--f-mono);font-size:24px;color:oklch(0.78 0.04 90);letter-spacing:0.08em;">
+        <span>MAYANK · FOUNDER</span>
+        <span style="color:var(--gold)">|</span>
+        <span>KISANSAATHI.NET</span>
+        <span style="color:var(--gold)">|</span>
+        <span>BIT MESRA · TBI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</deck-stage>
+
+<!-- ── react + babel + components ───────────────────────── -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="tokens.js"></script>
+<script type="text/babel" src="components.jsx"></script>
+<script src="deck-stage.js"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+
+<script type="text/babel">
+// ── Tweakable defaults — Ask slide knobs ────────────────────────
+const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
+  "cheque_lakh": 6,
+  "equity_pct": 7.5,
+  "table_ceiling_cr": 3,
+  "show_ceiling_anchor": true
+}/*EDITMODE-END*/;
+
+const fmtLakh = (n) => {
+  if (n >= 100) {
+    const cr = n / 100;
+    return cr === Math.round(cr) ? `₹${cr} Cr` : `₹${cr.toFixed(2)} Cr`;
+  }
+  return n === Math.round(n) ? `₹${n} L` : `₹${n.toFixed(1)} L`;
+};
+
+function AskSlide() {
+  const [tweaks] = window.useTweaks(TWEAK_DEFAULTS);
+  const cheque = Number(tweaks.cheque_lakh) || 0;     // in lakh
+  const equity = Number(tweaks.equity_pct) || 0.0001;  // %
+  const postMoney = cheque / (equity / 100);           // lakh
+  const preMoney = postMoney - cheque;                 // lakh
+  const ceiling = Number(tweaks.table_ceiling_cr) || 0; // crore
+
+  // Side-effects: keep slide-22 + slide-24 copy in sync
+  React.useEffect(() => {
+    const preStr = fmtLakh(preMoney);
+    const askLine = `${fmtLakh(cheque)} · ${equity}% · ${preStr} pre-money`;
+    const eyebrow = document.getElementById("valDefEyebrow");
+    const mid = document.getElementById("valDefMid");
+    const closing = document.getElementById("closingAsk");
+    if (eyebrow) eyebrow.textContent = preStr;
+    if (mid) mid.textContent = preStr;
+    if (closing) closing.textContent = askLine;
+  }, [cheque, equity, preMoney]);
+
+  return (
+    <div style={{display:"grid", gridTemplateColumns:"1.4fr 1fr", gap:"100px", flex:1, alignItems:"center", width:"100%"}}>
+      <div>
+        <div style={{fontFamily:"var(--f-display)", fontStyle:"italic", fontSize:"36px", color:"oklch(0.85 0.04 90)", marginBottom:"24px"}}>We are raising</div>
+        <div style={{fontFamily:"var(--f-display)", fontSize:"300px", fontWeight:400, lineHeight:0.92, letterSpacing:"-0.04em", color:"var(--gold)"}}>
+          {fmtLakh(cheque)}
+        </div>
+        <div style={{fontFamily:"var(--f-display)", fontStyle:"italic", fontSize:"48px", color:"var(--bg)", marginTop:"24px", lineHeight:1.2}}>
+          for <em style={{color:"var(--gold)", fontStyle:"italic"}}>{equity}%</em> equity
+        </div>
+        <div style={{marginTop:"48px", fontSize:"28px", color:"oklch(0.85 0.04 90)", maxWidth:"800px", lineHeight:1.5}}>
+          At {fmtLakh(preMoney)} pre-money · {fmtLakh(postMoney)} post-money. Open to SAFE / convertible structure. Ticket size and instrument both negotiable on table.
+        </div>
+      </div>
+
+      <div style={{display:"flex", flexDirection:"column", gap:"24px"}}>
+        <div style={{padding:"32px", background:"oklch(0.4 0.05 145)", borderRadius:"6px"}}>
+          <div className="label" style={{color:"var(--gold)"}}>PRE-MONEY</div>
+          <div style={{fontFamily:"var(--f-display)", fontSize:"80px", fontWeight:500, color:"var(--bg)", lineHeight:1, marginTop:"8px"}}>{fmtLakh(preMoney)}</div>
+        </div>
+        <div style={{padding:"32px", background:"oklch(0.4 0.05 145)", borderRadius:"6px"}}>
+          <div className="label" style={{color:"var(--gold)"}}>CHEQUE SIZE</div>
+          <div style={{fontFamily:"var(--f-display)", fontSize:"80px", fontWeight:500, color:"var(--bg)", lineHeight:1, marginTop:"8px"}}>{fmtLakh(cheque)}</div>
+        </div>
+        <div style={{padding:"32px", background:"var(--gold)", color:"var(--ink)", borderRadius:"6px"}}>
+          <div className="label" style={{color:"var(--ink)"}}>POST-MONEY</div>
+          <div style={{fontFamily:"var(--f-display)", fontSize:"80px", fontWeight:500, color:"var(--ink)", lineHeight:1, marginTop:"8px"}}>{fmtLakh(postMoney)}</div>
+          {tweaks.show_ceiling_anchor && (
+            <div style={{marginTop:"12px", fontSize:"22px", color:"var(--ink)", opacity:0.75}}>vs. ₹{ceiling} Cr table-talk ceiling</div>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function AskTweaks() {
+  const [tweaks, setTweak] = window.useTweaks(TWEAK_DEFAULTS);
+  const { TweaksPanel, TweakSection, TweakSlider, TweakToggle, TweakRow } = window;
+  const cheque = Number(tweaks.cheque_lakh) || 0;
+  const equity = Number(tweaks.equity_pct) || 0.0001;
+  const postMoney = cheque / (equity / 100);
+  const preMoney = postMoney - cheque;
+  return (
+    <TweaksPanel title="Tweaks · Ask Slide">
+      <TweakSection label="Deal Terms">
+        <TweakSlider label="Cheque" unit=" L" min={1} max={50} step={0.5}
+          value={tweaks.cheque_lakh} onChange={(v) => setTweak("cheque_lakh", v)} />
+        <TweakSlider label="Equity" unit=" %" min={1} max={25} step={0.5}
+          value={tweaks.equity_pct} onChange={(v) => setTweak("equity_pct", v)} />
+        <TweakSlider label="Ceiling" unit=" Cr" min={1} max={10} step={0.5}
+          value={tweaks.table_ceiling_cr} onChange={(v) => setTweak("table_ceiling_cr", v)} />
+        <TweakToggle label="Show ceiling anchor"
+          value={tweaks.show_ceiling_anchor} onChange={(v) => setTweak("show_ceiling_anchor", v)} />
+      </TweakSection>
+      <TweakSection label="Computed">
+        <TweakRow label="Pre-money" value={fmtLakh(preMoney)} />
+        <TweakRow label="Post-money" value={fmtLakh(postMoney)} />
+      </TweakSection>
+    </TweaksPanel>
+  );
+}
+
+// Mount react components into their slide containers
+function mount(id, el) {
+  const node = document.getElementById(id);
+  if (!node) return;
+  ReactDOM.createRoot(node).render(el);
+}
+
+// Animated stat bars on slide 3
+function StatBars() {
+  const ref = React.useRef(null);
+  const [show, setShow] = React.useState(false);
+  React.useEffect(() => {
+    if (!ref.current) return;
+    const slide = ref.current.closest("section");
+    const stage = slide && slide.parentElement;
+    // Fire after mount so CSS transition plays
+    const t = setTimeout(() => setShow(true), 200);
+    const onChange = (e) => {
+      if (e.detail && e.detail.slide === slide) setShow(true);
+    };
+    if (stage) stage.addEventListener("slidechange", onChange);
+    return () => {
+      clearTimeout(t);
+      if (stage) stage.removeEventListener("slidechange", onChange);
+    };
+  }, []);
+  const bars = [
+    { label: "Total agri-credit demand", sub: "NABARD est., FY24", value: 600, max: 600, color: "var(--ink-soft)", note: "₹6 L Cr" },
+    { label: "Met by formal channels", sub: "Banks · RRBs · co-ops", value: 380, max: 600, color: "var(--primary)", note: "₹3.8 L Cr" },
+    { label: "Met by informal lenders", sub: "Moneylenders · traders @ 30–40%", value: 150, max: 600, color: "var(--accent)", note: "₹1.5 L Cr" },
+    { label: "Unmet · skipped sowing", sub: "Translates to lost crop cycles", value: 70, max: 600, color: "var(--gold)", note: "₹0.7 L Cr" },
+  ];
+  return (
+    <div ref={ref}>
+      {bars.map((b, i) => {
+        const pct = (b.value / b.max) * 100;
+        return (
+          <div key={i} style={{ marginBottom: 28 }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 10 }}>
+              <div>
+                <div style={{ fontFamily: "var(--f-display)", fontSize: 30, fontWeight: 500 }}>{b.label}</div>
+                <div style={{ fontSize: 20, color: "var(--ink-mute)", fontFamily: "var(--f-mono)", letterSpacing: "0.05em" }}>{b.sub}</div>
+              </div>
+              <div style={{ fontFamily: "var(--f-display)", fontSize: 38, fontWeight: 500, color: b.color }}>{b.note}</div>
+            </div>
+            <div className="bar-track" style={{ height: 16 }}>
+              <div style={{ height: "100%", background: b.color, width: show ? pct + "%" : 0, transition: `width 1s ease ${i * 0.15}s`, borderRadius: 2 }} />
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+mount("creditbars", <StatBars />);
+mount("mandiTicker", <MandiTicker />);
+mount("soilDemo", <SoilToCropDemo />);
+mount("marketWaterfall", <MarketWaterfall />);
+mount("unitEcon", <UnitEconCalc />);
+mount("valDef", <ValuationDefense />);
+mount("askSlide", <AskSlide />);
+
+// Tweaks panel — mount into a top-level container
+const tweaksRoot = document.createElement("div");
+document.body.appendChild(tweaksRoot);
+ReactDOM.createRoot(tweaksRoot).render(<AskTweaks />);
+</script>
+
+</body>
+</html>
