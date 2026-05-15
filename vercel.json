@@ -1,0 +1,7 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/", "destination": "/Kisan%20Saathi%20Pitch%20Deck.html" },
+    { "source": "/standalone", "destination": "/Kisan%20Saathi%20Pitch%20Deck%20(standalone).html" }
+  ]
+}
